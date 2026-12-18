@@ -1,0 +1,1 @@
+Use notebooks/CSCI1409_main.ipynb. In Colab, run from the top. When prompted, upload this ZIP backup. The notebook restores it to /content/repo. The test set currently has 141 photos; add at least 9 eligible original smartphone photos before running the test-set audit/freeze cell.

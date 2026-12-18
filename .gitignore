@@ -1,0 +1,5 @@
+# training/validation crops: rebuilt by src/prepare_training_data.py, not committed
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

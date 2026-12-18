@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+        book     0.9268    1.0000    0.9620        38
+         cup     0.9737    0.9737    0.9737        38
+      laptop     0.9722    0.9211    0.9459        38
+         pen     1.0000    0.9737    0.9867        38
+
+    accuracy                         0.9671       152
+   macro avg     0.9682    0.9671    0.9671       152
+weighted avg     0.9682    0.9671    0.9671       152

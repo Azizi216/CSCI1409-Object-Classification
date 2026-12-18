@@ -1,0 +1,1 @@
+run_id,date,experiment,model,augmentation,seed,pretrained,lr,batch_size,max_epochs,epochs_run,best_epoch,best_val_loss,best_val_macro_f1,test_accuracy,test_macro_f1,train_minutes,status,notes

@@ -1,0 +1,41 @@
+original_folder,file,reason
+Book,photo_2026-12-18_00-38-39.jpg,"multi_object: book, cup and laptop all in frame (two other test classes)"
+Book,photo_2026-12-18_00-39-24.jpg,"multi_object: book, cup and laptop all in frame (two other test classes)"
+Book,photo_2026-12-18_00-50-03.jpg,multi_object: cup and book equally prominent
+Book,photo_23_2026-12-17_23-46-11.jpg,"near_duplicate of Book/photo_22_2026-12-17_23-46-11.jpg (same notebook, same position)"
+Laptop,01346fa7-15b0-534e-b85a-cfea57fb5d2d.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,08554499-578d-51c0-a267-14d987a4bb82.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,09e2d0f1-c8b3-5ce9-8d2e-ef3e3599df9a.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,101e78f7-a0f3-5978-9c9e-ff5ddc658a11.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,10dced07-1264-5d42-92a1-e0e9a627a4fc.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,42007e46-3abd-52ff-ac5d-f1a68fe1bbf9.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,420e0983-daef-5bec-80e2-7dfac0d1db34.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,4936911f-c067-5acc-9a85-f586d4a67c54.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,6389126e-31ad-5341-9c37-f05ed7b0d714.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,67499ff7-c603-5a87-bed7-15a526b96521.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,8039eef3-43c2-5b12-a1a1-43b381759eb1.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,822cb526-d447-51cc-b606-774734fdf0e3.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,9ca5fd23-c025-537f-be47-8db0914024ab.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,9cbda665-56ef-5423-85ce-48a704430767.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo + privacy: shows a child"
+Laptop,9e40124a-67f6-50d7-8ee4-01462e32ef4a.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,9e7f3501-4612-5a46-bdb4-1e54338d88a6.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,9fc2bef1-2ef3-5d47-a2f3-10ae5b432654.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,a1689b97-d6cf-5669-87d5-0efb6d2aea01.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,a3d544c1-8069-51d7-af7e-db5a61556283.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,c49d5320-44b1-5ee8-8123-23266befcace.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,c5ce7146-9092-594f-bc83-7320e798c98f.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,c7c068a7-2d3d-5b48-af1e-6303f38ccc45.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,c88801fb-9e85-55e7-83ad-5583a8391f8f.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,cbd71415-9a3b-5235-a3de-ae894aaddd36.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,eb9fb838-7899-5159-8924-8ff146cbd148.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,ec32779f-ac8b-533e-8e06-4b695c2a63bd.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,f37aad7c-0db3-5f61-bf01-10d9ae0991d8.jpeg,"not_original: appears downloaded (UUID file name, max 800 px, Dell models in many different homes); not your smartphone photo"
+Laptop,laptop-xps-14-9440-pdp-display-sl.png,not_original: Dell product/marketing image (not your photo; copyrighted)
+Laptop,laptop-xps-14-9440-pdp-innovative-interiors-a-sl.png,not_original: Dell product/marketing image (not your photo; copyrighted)
+Laptop,laptop-xps-14-9440-pdp-innovative-interiors-b-sl.jpeg,not_original: Dell product/marketing image (not your photo; copyrighted)
+Pen,photo_21_2026-12-17_23-52-16.jpg,"ambiguous_label: digital stylus, not an ink pen"
+Pen,photo_25_2026-12-17_23-52-16.jpg,"incorrect_label: correction pen (correction fluid), not a writing pen"
+Pen,photo_30_2026-12-17_23-52-16.jpg,"ambiguous_label: digital stylus, not an ink pen"
+Pen,photo_8_2026-12-18_00-44-58.jpg,exact_duplicate of Pen/photo_4_2026-12-18_00-44-58.jpg
+cup,photo_23_2026-12-18_00-26-07.jpg,near_duplicate of cup/photo_22_2026-12-18_00-26-07.jpg (same scene)
+cup,photo_9_2026-12-18_00-20-54.jpg,near_duplicate of cup/photo_8_2026-12-18_00-20-54.jpg (same scene)

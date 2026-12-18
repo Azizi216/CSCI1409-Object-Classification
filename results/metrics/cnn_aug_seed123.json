@@ -1,0 +1,76 @@
+{
+  "run_id": "cnn_aug_seed123",
+  "experiment": "cnn_aug",
+  "seed": 123,
+  "best_epoch": 25,
+  "n_test": 152,
+  "accuracy": 0.6644736842105263,
+  "macro_precision": 0.7102594339622642,
+  "macro_recall": 0.6644736842105263,
+  "macro_f1": 0.6633747077295464,
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      2,
+      6
+    ],
+    [
+      6,
+      21,
+      1,
+      10
+    ],
+    [
+      8,
+      3,
+      20,
+      7
+    ],
+    [
+      6,
+      0,
+      2,
+      30
+    ]
+  ],
+  "per_class": {
+    "book": {
+      "precision": 0.6,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.6818181818181818,
+      "support": 38.0
+    },
+    "cup": {
+      "precision": 0.875,
+      "recall": 0.5526315789473685,
+      "f1-score": 0.6774193548387096,
+      "support": 38.0
+    },
+    "laptop": {
+      "precision": 0.8,
+      "recall": 0.5263157894736842,
+      "f1-score": 0.6349206349206349,
+      "support": 38.0
+    },
+    "pen": {
+      "precision": 0.5660377358490566,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.6593406593406593,
+      "support": 38.0
+    },
+    "accuracy": 0.6644736842105263,
+    "macro avg": {
+      "precision": 0.7102594339622642,
+      "recall": 0.6644736842105263,
+      "f1-score": 0.6633747077295464,
+      "support": 152.0
+    },
+    "weighted avg": {
+      "precision": 0.7102594339622642,
+      "recall": 0.6644736842105263,
+      "f1-score": 0.6633747077295463,
+      "support": 152.0
+    }
+  }
+}
