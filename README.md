@@ -12,13 +12,13 @@ Classes: **book, cup, laptop, pen**. Development environment: Google Colab, Pyth
 ## Current dataset status
 | Class | Current test photos |
 |---|---:|
-| book | 34 |
-| cup | 36 |
-| laptop | 37 |
-| pen | 34 |
-| **Total** | **141** |
+| book | 38 |
+| cup | 38 |
+| laptop | 38 |
+| pen | 38 |
+| **Total** | **152** |
 
-All 37 laptop images and every other existing test photo are preserved. Add at least 9 genuine smartphone photographs before freezing the test set. Recommended balanced addition: 4 book, 2 cup, 1 laptop, 3 pen (151 total). See `dataset/DATASET_CARD.md` and `docs/FINAL_HANDOFF.md`.
+
 
 ## Repository layout
 ```text
